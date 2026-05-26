@@ -1,0 +1,34 @@
+{
+  "packageId": "com.gonaatu.puredesi",
+  "host": "your-domain.com",
+  "name": "Pure Desi Country Chicken",
+  "launcherName": "GoNaatu",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#2d6a2d",
+  "navigationColor": "#2d6a2d",
+  "navigationColorDark": "#1e4a1e",
+  "navigationDividerColor": "#2d6a2d",
+  "navigationDividerColorDark": "#1e4a1e",
+  "backgroundColor": "#ffffff",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://your-domain.com/icons/icon-512.png",
+  "maskableIconUrl": "https://your-domain.com/icons/icon-512.png",
+  "monochromeIconUrl": "https://your-domain.com/icons/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "gonaatu"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [
+    {
+      "name": "My Orders",
+      "shortName": "Orders",
+      "url": "/orders.html",
+      "icons": [{ "src": "https://your-domain.com/icons/icon-96.png", "sizes": "96x96" }]
+    }
+  ]
+}
